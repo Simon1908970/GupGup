@@ -41,6 +41,15 @@ export interface Business {
   phone?: string;
 }
 
+export interface TopikQuestion {
+  id: string;
+  displayDate: string;
+  passage?: string;
+  question: string;
+  choices: string[];
+  answerIndex: number;
+  explanation: string;
+}
 
 export type BoxStyle = "large" | "grid";
 

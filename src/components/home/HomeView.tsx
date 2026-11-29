@@ -16,6 +16,7 @@ import type { CategorySlug, Post } from "@/lib/types";
 import { CategoryBox } from "@/components/board/CategoryBox";
 import { PopularPostsWidget } from "@/components/board/PopularPostsWidget";
 import { ExchangeRateTicker } from "@/components/board/ExchangeRateTicker";
+import { TopikQuestionWidget } from "@/components/board/TopikQuestionWidget";
 import { CountryMapWidget } from "@/components/map/CountryMapWidget";
 import { WelcomeToast } from "@/components/common/WelcomeToast";
 
@@ -90,6 +91,7 @@ export function HomeView({ initialPostsByCategory }: HomeViewProps) {
       <WelcomeToast />
       <ExchangeRateTicker />
       <CountryMapWidget compact />
+      <TopikQuestionWidget />
       <PopularPostsWidget posts={popularPosts} />
 
       <section className="grid grid-cols-1 gap-4 md:grid-cols-2">

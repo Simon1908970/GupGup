@@ -284,6 +284,7 @@ const ko = {
   "map.category.admin": "행정·법률",
   "map.category.shipping": "국제택배",
   "map.category.etc": "기타",
+  "topik.title": "오늘의 한국어 연습문제",
 
   "board.reply": "답글",
   "board.replyPlaceholder": "답글을 입력하세요",
@@ -646,6 +647,7 @@ const en: Dictionary = {
   "map.category.admin": "Admin & legal",
   "map.category.shipping": "International shipping",
   "map.category.etc": "Other",
+  "topik.title": "Today's Korean Practice Question",
 
   "board.reply": "Reply",
   "board.replyPlaceholder": "Write a reply",
@@ -997,6 +999,7 @@ const vi: Partial<Dictionary> = {
   "map.category.admin": "Hành chính & pháp lý",
   "map.category.shipping": "Vận chuyển quốc tế",
   "map.category.etc": "Khác",
+  "topik.title": "Câu hỏi luyện tiếng Hàn hôm nay",
 
   "board.reply": "Trả lời",
   "board.replyPlaceholder": "Viết trả lời",
@@ -1348,6 +1351,7 @@ const th: Partial<Dictionary> = {
   "map.category.admin": "งานราชการ·กฎหมาย",
   "map.category.shipping": "ขนส่งระหว่างประเทศ",
   "map.category.etc": "อื่นๆ",
+  "topik.title": "คำถามฝึกภาษาเกาหลีวันนี้",
 
   "board.reply": "ตอบกลับ",
   "board.replyPlaceholder": "แสดงความคิดเห็นตอบกลับ",
@@ -1699,6 +1703,7 @@ const id: Partial<Dictionary> = {
   "map.category.admin": "Administrasi & hukum",
   "map.category.shipping": "Pengiriman internasional",
   "map.category.etc": "Lainnya",
+  "topik.title": "Soal Latihan Bahasa Korea Hari Ini",
 
   "board.reply": "Balas",
   "board.replyPlaceholder": "Tulis balasan",
@@ -2050,6 +2055,7 @@ const tl: Partial<Dictionary> = {
   "map.category.admin": "Administrasyon at legal",
   "map.category.shipping": "International shipping",
   "map.category.etc": "Iba pa",
+  "topik.title": "Araling Koreano Ngayon",
 
   "board.reply": "Sagot",
   "board.replyPlaceholder": "Sumulat ng sagot",
@@ -2401,6 +2407,7 @@ const lo: Partial<Dictionary> = {
   "map.category.admin": "ບໍລິຫານ ແລະ ກົດໝາຍ",
   "map.category.shipping": "ການຂົນສົ່ງສາກົນ",
   "map.category.etc": "ອື່ນໆ",
+  "topik.title": "ຄຳຖາມຝຶກພາສາເກົາຫຼີມື້ນີ້",
 
   "board.reply": "ຕອບ",
   "board.replyPlaceholder": "ຂຽນການຕອບ",
@@ -2752,6 +2759,7 @@ const my: Partial<Dictionary> = {
   "map.category.admin": "အုပ်ချုပ်ရေးနှင့်ဥပဒေ",
   "map.category.shipping": "နိုင်ငံတကာပို့ဆောင်ရေး",
   "map.category.etc": "အခြား",
+  "topik.title": "ဒီနေ့ကိုရီးယားစာလေ့ကျင့်ခန်း",
 
   "board.reply": "ပြန်စာ",
   "board.replyPlaceholder": "ပြန်စာရေးပါ",
@@ -3103,6 +3111,7 @@ const mn: Partial<Dictionary> = {
   "map.category.admin": "Захиргаа & хууль",
   "map.category.shipping": "Олон улсын тээвэр",
   "map.category.etc": "Бусад",
+  "topik.title": "Өнөөдрийн солонгос хэлний дасгал",
 
   "board.reply": "Хариулт",
   "board.replyPlaceholder": "Хариулт бичих",
@@ -3454,6 +3463,7 @@ const ru: Partial<Dictionary> = {
   "map.category.admin": "Администрация и право",
   "map.category.shipping": "Международная доставка",
   "map.category.etc": "Другое",
+  "topik.title": "Сегодняшнее упражнение по корейскому",
 
   "board.reply": "Ответить",
   "board.replyPlaceholder": "Написать ответ",
@@ -3813,6 +3823,7 @@ const km: Partial<Dictionary> = {
   "map.category.admin": "រដ្ឋបាល និងច្បាប់",
   "map.category.shipping": "ដឹកជញ្ជូនអន្តរជាតិ",
   "map.category.etc": "ផ្សេងទៀត",
+  "topik.title": "សំណួរអនុវត្តភាសាកូរ៉េប្រចាំថ្ងៃ",
 
   "board.reply": "ឆ្លើយតប",
   "board.replyPlaceholder": "សរសេរការឆ្លើយតប",
