@@ -285,6 +285,7 @@ const ko = {
   "map.category.shipping": "국제택배",
   "map.category.etc": "기타",
   "topik.title": "오늘의 한국어 연습문제",
+  "topik.badge": "퀴즈",
 
   "board.reply": "답글",
   "board.replyPlaceholder": "답글을 입력하세요",
@@ -648,6 +649,7 @@ const en: Dictionary = {
   "map.category.shipping": "International shipping",
   "map.category.etc": "Other",
   "topik.title": "Today's Korean Practice Question",
+  "topik.badge": "Quiz",
 
   "board.reply": "Reply",
   "board.replyPlaceholder": "Write a reply",
@@ -1000,6 +1002,7 @@ const vi: Partial<Dictionary> = {
   "map.category.shipping": "Vận chuyển quốc tế",
   "map.category.etc": "Khác",
   "topik.title": "Câu hỏi luyện tiếng Hàn hôm nay",
+  "topik.badge": "Đố vui",
 
   "board.reply": "Trả lời",
   "board.replyPlaceholder": "Viết trả lời",
@@ -1352,6 +1355,7 @@ const th: Partial<Dictionary> = {
   "map.category.shipping": "ขนส่งระหว่างประเทศ",
   "map.category.etc": "อื่นๆ",
   "topik.title": "คำถามฝึกภาษาเกาหลีวันนี้",
+  "topik.badge": "ควิซ",
 
   "board.reply": "ตอบกลับ",
   "board.replyPlaceholder": "แสดงความคิดเห็นตอบกลับ",
@@ -1704,6 +1708,7 @@ const id: Partial<Dictionary> = {
   "map.category.shipping": "Pengiriman internasional",
   "map.category.etc": "Lainnya",
   "topik.title": "Soal Latihan Bahasa Korea Hari Ini",
+  "topik.badge": "Kuis",
 
   "board.reply": "Balas",
   "board.replyPlaceholder": "Tulis balasan",
@@ -2056,6 +2061,7 @@ const tl: Partial<Dictionary> = {
   "map.category.shipping": "International shipping",
   "map.category.etc": "Iba pa",
   "topik.title": "Araling Koreano Ngayon",
+  "topik.badge": "Quiz",
 
   "board.reply": "Sagot",
   "board.replyPlaceholder": "Sumulat ng sagot",
@@ -2408,6 +2414,7 @@ const lo: Partial<Dictionary> = {
   "map.category.shipping": "ການຂົນສົ່ງສາກົນ",
   "map.category.etc": "ອື່ນໆ",
   "topik.title": "ຄຳຖາມຝຶກພາສາເກົາຫຼີມື້ນີ້",
+  "topik.badge": "ຄຳຖາມ",
 
   "board.reply": "ຕອບ",
   "board.replyPlaceholder": "ຂຽນການຕອບ",
@@ -2760,6 +2767,7 @@ const my: Partial<Dictionary> = {
   "map.category.shipping": "နိုင်ငံတကာပို့ဆောင်ရေး",
   "map.category.etc": "အခြား",
   "topik.title": "ဒီနေ့ကိုရီးယားစာလေ့ကျင့်ခန်း",
+  "topik.badge": "မေးခွန်း",
 
   "board.reply": "ပြန်စာ",
   "board.replyPlaceholder": "ပြန်စာရေးပါ",
@@ -3112,6 +3120,7 @@ const mn: Partial<Dictionary> = {
   "map.category.shipping": "Олон улсын тээвэр",
   "map.category.etc": "Бусад",
   "topik.title": "Өнөөдрийн солонгос хэлний дасгал",
+  "topik.badge": "Асуулт",
 
   "board.reply": "Хариулт",
   "board.replyPlaceholder": "Хариулт бичих",
@@ -3464,6 +3473,7 @@ const ru: Partial<Dictionary> = {
   "map.category.shipping": "Международная доставка",
   "map.category.etc": "Другое",
   "topik.title": "Сегодняшнее упражнение по корейскому",
+  "topik.badge": "Квиз",
 
   "board.reply": "Ответить",
   "board.replyPlaceholder": "Написать ответ",
@@ -3824,6 +3834,7 @@ const km: Partial<Dictionary> = {
   "map.category.shipping": "ដឹកជញ្ជូនអន្តរជាតិ",
   "map.category.etc": "ផ្សេងទៀត",
   "topik.title": "សំណួរអនុវត្តភាសាកូរ៉េប្រចាំថ្ងៃ",
+  "topik.badge": "សំណួរ",
 
   "board.reply": "ឆ្លើយតប",
   "board.replyPlaceholder": "សរសេរការឆ្លើយតប",
