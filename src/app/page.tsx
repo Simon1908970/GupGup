@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { CATEGORIES, CATEGORY_ORDER } from "@/lib/constants/categories";
 import { fetchLatestPosts } from "@/lib/supabase/posts";
 import type { CategorySlug, Post } from "@/lib/types";
@@ -9,6 +10,10 @@ import { HomeView } from "@/components/home/HomeView";
 // 로그인한 사람에게만 보여줘야 해서 여기서는 항상 비워 두고, 실제 글 목록은
 // HomeView가 클라이언트에서 로그인 확인 후 채운다.
 export const revalidate = 60;
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default async function Home() {
   const entries = await Promise.all(

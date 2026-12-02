@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { CATEGORIES, CATEGORY_ORDER } from "@/lib/constants/categories";
 import { fetchPosts } from "@/lib/supabase/posts";
 import type { CategorySlug } from "@/lib/types";
@@ -12,6 +13,32 @@ function isValidCategory(v: string): v is CategorySlug {
 // 기본 필터(국가 전체·최신순·1페이지) 글 목록을 빌드/재검증 시점에 서버에서
 // 미리 받아와 크롤러가 받는 첫 HTML에도 글 목록이 그대로 들어있게 한다.
 export const revalidate = 60;
+
+// Search titles for each board, in Korean and English.
+const BOARD_NAMES: Record<CategorySlug, { ko: string; en: string }> = {
+  news: { ko: "뉴스", en: "News" },
+  community: { ko: "커뮤니티", en: "Community" },
+  housing: { ko: "룸메이트", en: "Roommate" },
+  life: { ko: "한국 생활", en: "Life in Korea" },
+  marketplace: { ko: "중고거래", en: "Marketplace" },
+  university: { ko: "한국 대학교", en: "Universities" },
+  meeting: { ko: "모임", en: "Meet" },
+};
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ category: string }>;
+}): Promise<Metadata> {
+  const { category } = await params;
+  if (!isValidCategory(category)) return {};
+  const name = BOARD_NAMES[category];
+  return {
+    title: `${name.ko} · ${name.en}`,
+    description: `줍줍(Gup Gup Korea) ${name.ko} 게시판 - 한국에 사는 외국인들이 나누는 ${name.ko} 이야기. ${name.en} board for foreigners living in Korea.`,
+    alternates: { canonical: `/board/${category}` },
+  };
+}
 
 export function generateStaticParams() {
   return CATEGORY_ORDER.map((category) => ({ category }));

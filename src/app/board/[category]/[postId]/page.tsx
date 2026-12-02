@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { CATEGORIES } from "@/lib/constants/categories";
 import { fetchPostById } from "@/lib/supabase/posts";
 import { fetchComments } from "@/lib/supabase/comments";
@@ -14,6 +15,40 @@ function isValidCategory(v: string): v is CategorySlug {
 // 정적으로 구워지고(글 수가 계속 늘어나 빌드 시점에 전부 미리 만들 수 없음),
 // 이후 같은 경로는 60초 동안 캐시에서 그대로 나간다.
 export const revalidate = 60;
+
+// Each post gets its own search title and summary instead of the site-wide one.
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ category: string; postId: string }>;
+}): Promise<Metadata> {
+  const { category, postId } = await params;
+  if (!isValidCategory(category) || CATEGORIES[category].requiresAuth) return {};
+  try {
+    const post = await fetchPostById(category, postId);
+    if (!post) return {};
+    const description = post.body
+      .replace(/<[^>]*>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim()
+      .slice(0, 160);
+    const path = `/board/${category}/${postId}`;
+    return {
+      title: post.title,
+      description: description || undefined,
+      alternates: { canonical: path },
+      openGraph: {
+        type: "article",
+        title: post.title,
+        description: description || undefined,
+        url: path,
+        images: post.thumbnailUrl ? [post.thumbnailUrl] : undefined,
+      },
+    };
+  } catch {
+    return {};
+  }
+}
 
 export default async function PostDetailPage({
   params,

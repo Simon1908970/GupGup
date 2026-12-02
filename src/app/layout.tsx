@@ -29,9 +29,51 @@ const scDream = localFont({
   weight: "500",
 });
 
+const SITE_URL = (process.env.SITE_URL || "https://gupgupkorea.com").replace(/\/$/, "");
+
+const SITE_DESCRIPTION =
+  "줍줍(Gup Gup Korea)은 한국에 사는 외국인을 위한 커뮤니티예요. 한국 생활 정보, 룸메이트, 중고거래, 한국 대학교, 뉴스를 함께 나눠요. " +
+  "Gup Gup Korea is a community for foreigners living in Korea: life in Korea tips, roommates, marketplace, universities and news.";
+
 export const metadata: Metadata = {
-  title: "Gup Gup (줍줍)",
-  description: "한국에 거주하는 외국인을 위한 커뮤니티, 줍줍",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Gup Gup Korea (줍줍) - 한국 거주 외국인 커뮤니티 | Community for foreigners in Korea",
+    // Board and post pages put their own title in front of this.
+    template: "%s | Gup Gup Korea (줍줍)",
+  },
+  description: SITE_DESCRIPTION,
+  applicationName: "Gup Gup Korea",
+  keywords: [
+    "Gup Gup Korea",
+    "GupGup",
+    "gupgupkorea",
+    "줍줍",
+    "줍줍코리아",
+    "한국 거주 외국인 커뮤니티",
+    "foreigners in Korea",
+    "life in Korea",
+    "Korea community",
+  ],
+  openGraph: {
+    type: "website",
+    siteName: "Gup Gup Korea (줍줍)",
+    title: "Gup Gup Korea (줍줍) - 한국 거주 외국인 커뮤니티",
+    description: SITE_DESCRIPTION,
+    url: "/",
+    locale: "ko_KR",
+    images: ["/gupgup-app-icon-1024.png"],
+  },
+};
+
+// Tells Google the site's name (and other names people search for), so it can
+// show "Gup Gup Korea" as the site name and match searches like "줍줍코리아".
+const WEBSITE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Gup Gup Korea",
+  alternateName: ["줍줍", "줍줍코리아", "Gup Gup", "GupGup Korea", "gupgupkorea"],
+  url: `${SITE_URL}/`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -41,6 +83,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${notoSansKr.variable} ${freesentation.variable} ${scDream.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-white">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_JSON_LD) }}
+        />
         <LanguageProvider>
           <AuthProvider>
             <SiteHeader />
