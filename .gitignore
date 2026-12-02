@@ -62,3 +62,9 @@ next-env.d.ts
 
 # SDD tooling scratch
 /.superpowers/
+
+# QA 크롤러 — 나(개발자) 전용 로컬 스모크테스트 도구, 운영 계정 정보도 들어 있어 커밋 안 함
+/qa-crawler/
+
+# 페이스북 그룹 공유 추적 — 개인 계정 가입 그룹 목록·공유 이력(운영 정보), 커밋 안 함
+/facebook-groups/
