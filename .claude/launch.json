@@ -6,6 +6,12 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
       "port": 3000
+    },
+    {
+      "name": "daily-sns-viewer",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["news-digest/viewer/server.mjs", "--no-open"],
+      "port": 3030
     }
   ]
 }

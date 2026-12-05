@@ -5,13 +5,13 @@ import os from "node:os";
 import path from "node:path";
 import { listCountries } from "./server.mjs";
 
-test("listCountries: 파일이 하나도 없으면 8개국 전부 updated=null", () => {
+test("listCountries: 파일이 하나도 없으면 9개국 전부 updated=null", () => {
   const dir = mkdtempSync(path.join(os.tmpdir(), "kculture-countries-"));
   try {
     const list = listCountries(dir);
-    assert.equal(list.length, 8);
+    assert.equal(list.length, 9);
     assert.ok(list.every((c) => c.updated === null));
-    assert.deepEqual(list.map((c) => c.code), ["vi", "th", "lo", "id", "my", "tl", "mn", "ru"]);
+    assert.deepEqual(list.map((c) => c.code), ["vi", "th", "lo", "id", "my", "tl", "mn", "kh", "ru"]);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

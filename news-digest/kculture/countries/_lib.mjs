@@ -9,6 +9,7 @@ export const COUNTRIES = [
   { code: "my", label: "미얀마" },
   { code: "tl", label: "필리핀" },
   { code: "mn", label: "몽골" },
+  { code: "kh", label: "캄보디아" },
   { code: "ru", label: "기타(중앙아시아 등)" },
 ];
 

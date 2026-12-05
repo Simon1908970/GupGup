@@ -13,10 +13,10 @@ import {
   appendCountryFile,
 } from "./_lib.mjs";
 
-test("COUNTRIES: 8개국, 순서 고정", () => {
+test("COUNTRIES: 9개국, 순서 고정", () => {
   assert.deepEqual(
     COUNTRIES.map((c) => c.code),
-    ["vi", "th", "lo", "id", "my", "tl", "mn", "ru"],
+    ["vi", "th", "lo", "id", "my", "tl", "mn", "kh", "ru"],
   );
 });
 

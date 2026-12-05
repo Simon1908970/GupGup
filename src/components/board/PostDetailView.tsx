@@ -12,6 +12,7 @@ import { createComment, fetchComments } from "@/lib/supabase/comments";
 import { fetchBlockedIds } from "@/lib/supabase/blocks";
 import { isHttpUrl } from "@/lib/news/newsInput";
 import { useProfanityCheck } from "@/lib/moderation/useProfanityCheck";
+import { useCommentLinkCheck } from "@/lib/moderation/useLinkCheck";
 import type { CategorySlug, Comment, Post } from "@/lib/types";
 import { formatCount, formatDate } from "@/lib/utils";
 import { Avatar } from "@/components/common/Avatar";
@@ -19,6 +20,8 @@ import { CountryTag } from "@/components/common/CountryTag";
 import { NicknamePopup } from "@/components/common/NicknamePopup";
 import { CommentSection } from "@/components/board/CommentSection";
 import { PostBody } from "@/components/board/PostBody";
+import { EmbedFrame } from "@/components/board/EmbedFrame";
+import { extractEmbeds } from "@/lib/embeds";
 import { TranslateToggle } from "@/components/common/TranslateToggle";
 import { LikeButton } from "@/components/common/LikeButton";
 import { FirstPostPointsModal } from "@/components/common/FirstPostPointsModal";
@@ -54,6 +57,7 @@ export function PostDetailView({
   const [commentDraft, setCommentDraft] = useState("");
   const [posting, setPosting] = useState(false);
   const hasCommentProfanity = useProfanityCheck(commentDraft);
+  const hasCommentLink = useCommentLinkCheck(commentDraft);
   const viewCounted = useRef(false);
   const [showTranslation, setShowTranslation] = useState(false);
   const [translated, setTranslated] = useState<{
@@ -183,7 +187,7 @@ export function PostDetailView({
 
   async function handleCommentSubmit(e: React.FormEvent) {
     e.preventDefault();
-    if (!user || !commentDraft.trim() || !post || hasCommentProfanity) return;
+    if (!user || !commentDraft.trim() || !post || hasCommentProfanity || hasCommentLink) return;
     setPosting(true);
     try {
       await createComment(post.id, user.id, commentDraft.trim());
@@ -203,6 +207,8 @@ export function PostDetailView({
     setComments(updated);
     await refreshProfile();
   }
+
+  const newsEmbeds = config.slug === "news" ? extractEmbeds(post.body) : [];
 
   return (
     <div className="mx-auto max-w-2xl px-4 py-6">
@@ -310,6 +316,18 @@ export function PostDetailView({
           <p className="mb-1 text-xs font-semibold text-[var(--color-text-muted)]">
             {t("news.summaryLabel")}
           </p>
+          {newsEmbeds.length > 0 && (
+            <div className="mb-3 flex flex-col gap-3">
+              {newsEmbeds.map((embed) => (
+                <EmbedFrame
+                  key={embed.embedUrl}
+                  provider={embed.provider}
+                  embedUrl={embed.embedUrl}
+                  sourceUrl={embed.sourceUrl}
+                />
+              ))}
+            </div>
+          )}
           <div className="whitespace-pre-wrap break-words">
             {showTranslated && translated ? translated.body : post.body}
           </div>
@@ -359,6 +377,11 @@ export function PostDetailView({
                   {t("moderation.profanityWarning")}
                 </p>
               )}
+              {hasCommentLink && (
+                <p className="mb-2 text-xs text-[var(--color-brand-red)]">
+                  {t("moderation.commentLinkBlocked")}
+                </p>
+              )}
               <form onSubmit={handleCommentSubmit} className="flex gap-2">
                 <input
                   value={commentDraft}
@@ -367,7 +390,7 @@ export function PostDetailView({
                   className="h-9 flex-1 rounded-md border border-[var(--color-border-gray)] px-3 text-sm outline-none focus:border-[var(--color-brand-red)]"
                 />
                 <button
-                  disabled={posting || hasCommentProfanity}
+                  disabled={posting || hasCommentProfanity || hasCommentLink}
                   className="relative rounded-md bg-[var(--color-brand-red)] px-4 text-sm font-medium text-white disabled:opacity-50 gg-glossy-btn"
                 >
                   {t("common.submit")}

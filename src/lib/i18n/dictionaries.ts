@@ -213,6 +213,8 @@ const ko = {
   "write.pinAsNotice": "📌 목록 상단에 고정 (관리자 전용)",
   "write.goToOnboarding": "온보딩으로 이동",
   "moderation.profanityWarning": "비속어나 부적절한 표현이 포함되어 있어 등록할 수 없습니다. 내용을 확인해 주세요.",
+  "moderation.commentLinkBlocked": "댓글에는 인터넷 주소(링크)를 올릴 수 없습니다. 링크를 빼고 다시 입력해 주세요.",
+  "moderation.bodyLinkBlocked": "본문에는 유튜브·틱톡·페이스북 영상/게시물 링크만 올릴 수 있습니다. 다른 인터넷 주소는 빼고 다시 입력해 주세요.",
 
   "resetPassword.title": "새 비밀번호 설정",
   "resetPassword.submit": "비밀번호 변경",
@@ -577,6 +579,8 @@ const en: Dictionary = {
   "write.pinAsNotice": "📌 Pin to top of list (admin only)",
   "write.goToOnboarding": "Go to onboarding",
   "moderation.profanityWarning": "This contains profanity or inappropriate language and can't be posted. Please check your content.",
+  "moderation.commentLinkBlocked": "Links aren't allowed in comments. Please remove the link and try again.",
+  "moderation.bodyLinkBlocked": "Only YouTube, TikTok or Facebook video/post links are allowed in the body. Please remove other links and try again.",
 
   "resetPassword.title": "Set a new password",
   "resetPassword.submit": "Change password",
@@ -848,6 +852,8 @@ const vi: Partial<Dictionary> = {
   "write.needProfile": "Vui lòng hoàn tất thiết lập hồ sơ trước.",
   "write.goToOnboarding": "Đi đến thiết lập hồ sơ",
   "moderation.profanityWarning": "Nội dung chứa từ ngữ thô tục hoặc không phù hợp nên không thể đăng. Vui lòng kiểm tra lại nội dung.",
+  "moderation.commentLinkBlocked": "Không được đăng liên kết (link) trong bình luận. Vui lòng xóa liên kết và nhập lại.",
+  "moderation.bodyLinkBlocked": "Trong nội dung bài viết chỉ được đăng liên kết video/bài đăng của YouTube, TikTok hoặc Facebook. Vui lòng xóa các liên kết khác và nhập lại.",
 
   "resetPassword.title": "Đặt mật khẩu mới",
   "resetPassword.submit": "Đổi mật khẩu",
@@ -1199,6 +1205,8 @@ const th: Partial<Dictionary> = {
   "write.needProfile": "กรุณาตั้งค่าโปรไฟล์ให้เสร็จก่อน",
   "write.goToOnboarding": "ไปที่การตั้งค่าโปรไฟล์",
   "moderation.profanityWarning": "เนื้อหามีคำหยาบหรือข้อความที่ไม่เหมาะสม จึงไม่สามารถโพสต์ได้ กรุณาตรวจสอบเนื้อหาอีกครั้ง",
+  "moderation.commentLinkBlocked": "ไม่สามารถใส่ลิงก์ในความเห็นได้ กรุณาลบลิงก์แล้วลองใหม่",
+  "moderation.bodyLinkBlocked": "ในเนื้อหาโพสต์สามารถใส่ได้เฉพาะลิงก์วิดีโอ/โพสต์จาก YouTube, TikTok หรือ Facebook เท่านั้น กรุณาลบลิงก์อื่นแล้วลองใหม่",
 
   "resetPassword.title": "ตั้งรหัสผ่านใหม่",
   "resetPassword.submit": "เปลี่ยนรหัสผ่าน",
@@ -1552,6 +1560,8 @@ const id: Partial<Dictionary> = {
   "write.needProfile": "Silakan lengkapi pengaturan profil terlebih dahulu.",
   "write.goToOnboarding": "Ke pengaturan profil",
   "moderation.profanityWarning": "Konten mengandung kata kasar atau tidak pantas sehingga tidak dapat diposting. Silakan periksa kembali isinya.",
+  "moderation.commentLinkBlocked": "Tautan (link) tidak boleh dicantumkan di komentar. Silakan hapus tautan tersebut dan coba lagi.",
+  "moderation.bodyLinkBlocked": "Pada isi postingan hanya boleh mencantumkan tautan video/postingan dari YouTube, TikTok, atau Facebook. Silakan hapus tautan lain dan coba lagi.",
 
   "resetPassword.title": "Atur kata sandi baru",
   "resetPassword.submit": "Ubah kata sandi",
@@ -1905,6 +1915,8 @@ const tl: Partial<Dictionary> = {
   "write.needProfile": "Mangyaring kumpletuhin muna ang setup ng profile.",
   "write.goToOnboarding": "Pumunta sa profile setup",
   "moderation.profanityWarning": "Hindi maipo-post ang nilalaman dahil may masasakit na salita o hindi angkop na expression. Pakisuri ang iyong sinulat.",
+  "moderation.commentLinkBlocked": "Hindi pinapayagan ang link sa komento. Pakitanggal ang link at subukan ulit.",
+  "moderation.bodyLinkBlocked": "Sa nilalaman ng post, pinapayagan lang ang link ng video/post mula sa YouTube, TikTok, o Facebook. Pakitanggal ang ibang link at subukan ulit.",
 
   "resetPassword.title": "Magtakda ng bagong password",
   "resetPassword.submit": "Baguhin ang password",
@@ -2260,6 +2272,8 @@ const lo: Partial<Dictionary> = {
   "write.needProfile": "ກະລຸນາຕັ້ງໂປຣໄຟລ໌ໃຫ້ສຳເລັດກ່ອນ.",
   "write.goToOnboarding": "ໄປທີ່ການຕັ້ງໂປຣໄຟລ໌",
   "moderation.profanityWarning": "ເນື້ອຫາມີຄຳຫຍາບ ຫຼື ຂໍ້ຄວາມທີ່ບໍ່ເໝາະສົມ ຈຶ່ງບໍ່ສາມາດລົງປະກາດໄດ້. ກະລຸນາກວດສອບເນື້ອຫາອີກຄັ້ງ.",
+  "moderation.commentLinkBlocked": "ບໍ່ອະນຸຍາດໃຫ້ລິ້ງ (link) ຢູ່ໃນຄຳເຫັນ. ກະລຸນາລຶບລິ້ງແລ້ວລອງໃໝ່.",
+  "moderation.bodyLinkBlocked": "ໃນເນື້ອຫາໂພສ, ອະນຸຍາດໃຫ້ມີແຕ່ລິ້ງວິດີໂອ/ໂພສຈາກ YouTube, TikTok ຫຼື Facebook ເທົ່ານັ້ນ. ກະລຸນາລຶບລິ້ງອື່ນແລ້ວລອງໃໝ່.",
 
   "resetPassword.title": "ຕັ້ງລະຫັດຜ່ານໃໝ່",
   "resetPassword.submit": "ປ່ຽນລະຫັດຜ່ານ",
@@ -2613,6 +2627,8 @@ const my: Partial<Dictionary> = {
   "write.needProfile": "ကျေးဇူးပြု၍ ပရိုဖိုင်တည်ဆောက်မှုကို ဦးစွာပြီးမြောက်အောင်ပြုလုပ်ပါ။",
   "write.goToOnboarding": "ပရိုဖိုင်တည်ဆောက်ရန်သို့သွားရန်",
   "moderation.profanityWarning": "အကြောင်းအရာတွင် ရိုင်းစိုင်းသော စကား သို့မဟုတ် မသင့်လျော်သော အသုံးအနှုန်းများ ပါဝင်နေသောကြောင့် တင်ပို့၍ မရပါ။ အကြောင်းအရာကို ပြန်စစ်ဆေးပေးပါ။",
+  "moderation.commentLinkBlocked": "မှတ်ချက်များတွင် လင့်ခ် (link) တင်ခွင့်မရှိပါ။ လင့်ခ်ကို ဖျက်ပြီး ပြန်ကြိုးစားပါ။",
+  "moderation.bodyLinkBlocked": "ပို့စ်အကြောင်းအရာတွင် YouTube၊ TikTok သို့မဟုတ် Facebook ဗီဒီယို/ပို့စ် လင့်ခ်များသာ တင်နိုင်ပါသည်။ အခြားလင့်ခ်များကို ဖျက်ပြီး ပြန်ကြိုးစားပါ။",
 
   "resetPassword.title": "စကားဝှက်အသစ်သတ်မှတ်ရန်",
   "resetPassword.submit": "စကားဝှက်ပြောင်းရန်",
@@ -2966,6 +2982,8 @@ const mn: Partial<Dictionary> = {
   "write.needProfile": "Эхлээд профайл тохиргоогоо дуусгана уу.",
   "write.goToOnboarding": "Профайл тохиргоо руу очих",
   "moderation.profanityWarning": "Агуулгад доромжлолын үг эсвэл зохисгүй илэрхийлэл орсон тул нийтлэх боломжгүй байна. Агуулгаа шалгаж үзээрэй.",
+  "moderation.commentLinkBlocked": "Сэтгэгдэлд холбоос (линк) оруулах боломжгүй. Холбоосыг устгаад дахин оруулна уу.",
+  "moderation.bodyLinkBlocked": "Нийтлэлийн агуулгад YouTube, TikTok, Facebook-ийн видео/нийтлэлийн холбоос л оруулах боломжтой. Бусад холбоосыг устгаад дахин оруулна уу.",
 
   "resetPassword.title": "Шинэ нууц үг тохируулах",
   "resetPassword.submit": "Нууц үг солих",
@@ -3319,6 +3337,8 @@ const ru: Partial<Dictionary> = {
   "write.needProfile": "Пожалуйста, сначала завершите настройку профиля.",
   "write.goToOnboarding": "Перейти к настройке профиля",
   "moderation.profanityWarning": "Текст содержит ненормативную лексику или неподобающие выражения, поэтому его нельзя опубликовать. Пожалуйста, проверьте содержание.",
+  "moderation.commentLinkBlocked": "Ссылки в комментариях запрещены. Пожалуйста, удалите ссылку и попробуйте снова.",
+  "moderation.bodyLinkBlocked": "В тексте публикации можно размещать только ссылки на видео/посты YouTube, TikTok или Facebook. Пожалуйста, удалите другие ссылки и попробуйте снова.",
 
   "resetPassword.title": "Установите новый пароль",
   "resetPassword.submit": "Сменить пароль",
@@ -3762,6 +3782,8 @@ const km: Partial<Dictionary> = {
   "write.pinAsNotice": "📌 ខ្ទាស់លើគេនៅក្នុងបញ្ជី (សម្រាប់អ្នកគ្រប់គ្រងប៉ុណ្ណោះ)",
   "write.goToOnboarding": "ទៅកាន់ការណែនាំដំបូង",
   "moderation.profanityWarning": "ខ្លឹមសារមានពាក្យអសុរោះ ឬកន្សោមមិនសមរម្យ ដូច្នេះមិនអាចបង្ហោះបានទេ។ សូមពិនិត្យមើលខ្លឹមសាររបស់អ្នកម្តងទៀត។",
+  "moderation.commentLinkBlocked": "មិនអនុញ្ញាតឱ្យដាក់លីងក៍ (link) នៅក្នុងមតិយោបល់ទេ។ សូមលុបលីងក៍ចេញ រួចព្យាយាមម្តងទៀត។",
+  "moderation.bodyLinkBlocked": "ក្នុងខ្លឹមសារប្រកាស អនុញ្ញាតតែលីងក៍វីដេអូ/ប្រកាសពី YouTube, TikTok ឬ Facebook ប៉ុណ្ណោះ។ សូមលុបលីងក៍ផ្សេងទៀតចេញ រួចព្យាយាមម្តងទៀត។",
 
   "resetPassword.title": "កំណត់ពាក្យសម្ងាត់ថ្មី",
   "resetPassword.submit": "ប្តូរពាក្យសម្ងាត់",

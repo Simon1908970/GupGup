@@ -6,6 +6,7 @@ import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { useAuth } from "@/lib/auth/AuthProvider";
 import { formatDate } from "@/lib/utils";
 import { useProfanityCheck } from "@/lib/moderation/useProfanityCheck";
+import { useCommentLinkCheck } from "@/lib/moderation/useLinkCheck";
 import { Avatar } from "@/components/common/Avatar";
 import { NicknamePopup } from "@/components/common/NicknamePopup";
 import { ReportModal } from "@/components/common/ReportModal";
@@ -20,10 +21,11 @@ function ReplyInput({ onCancel, onSubmit }: ReplyInputProps) {
   const [draft, setDraft] = useState("");
   const [posting, setPosting] = useState(false);
   const hasProfanity = useProfanityCheck(draft);
+  const hasLink = useCommentLinkCheck(draft);
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    if (!draft.trim() || hasProfanity) return;
+    if (!draft.trim() || hasProfanity || hasLink) return;
     setPosting(true);
     try {
       await onSubmit(draft.trim());
@@ -38,6 +40,9 @@ function ReplyInput({ onCancel, onSubmit }: ReplyInputProps) {
     <form onSubmit={handleSubmit} className="mt-2 flex flex-col gap-1.5">
       {hasProfanity && (
         <p className="text-xs text-[var(--color-brand-red)]">{t("moderation.profanityWarning")}</p>
+      )}
+      {hasLink && (
+        <p className="text-xs text-[var(--color-brand-red)]">{t("moderation.commentLinkBlocked")}</p>
       )}
       <div className="flex gap-2">
         <input
@@ -55,7 +60,7 @@ function ReplyInput({ onCancel, onSubmit }: ReplyInputProps) {
           {t("common.cancel")}
         </button>
         <button
-          disabled={posting || hasProfanity || !draft.trim()}
+          disabled={posting || hasProfanity || hasLink || !draft.trim()}
           className="relative rounded-md bg-[var(--color-brand-red)] px-3 text-xs font-medium text-white disabled:opacity-50 gg-glossy-btn"
         >
           {t("common.submit")}
