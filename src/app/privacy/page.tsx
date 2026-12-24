@@ -40,8 +40,8 @@ export default function PrivacyPage() {
 
       <p className="mt-8 text-xs text-[var(--color-text-muted)]">
         {lang === "ko"
-          ? "공고일자: 2026년 12월 24일 / 시행일자: 2026년 12월 31일"
-          : "Announced: December 24, 2026 / Effective: December 31, 2026"}
+          ? "공고일자: 2026년 12월 24일 / 시행일자: 2027년 1월 23일"
+          : "Announced: December 24, 2026 / Effective: January 23, 2027"}
       </p>
     </div>
   );

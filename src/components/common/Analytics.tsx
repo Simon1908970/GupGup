@@ -10,7 +10,7 @@ const SKIP = /^\/(auth|reset-password|admin)(\/|$)/;
 
 // The privacy policy that discloses analytics takes effect on this date (Korea
 // time). Checked in the browser because pages are prerendered at build time.
-const START = Date.parse("2026-12-31T00:00:00+09:00");
+const START = Date.parse("2027-01-23T00:00:00+09:00");
 
 // Page changes inside the site are counted by GA's own "page changes based on
 // browser history events" setting (on by default). ignore_referrer keeps the
