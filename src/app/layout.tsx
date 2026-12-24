@@ -9,6 +9,7 @@ import "./globals.css";
 import "flag-icons/css/flag-icons.min.css";
 import { LanguageProvider } from "@/lib/i18n/LanguageProvider";
 import { AuthProvider } from "@/lib/auth/AuthProvider";
+import { Analytics } from "@/components/common/Analytics";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 
 const notoSansKr = Noto_Sans_KR({
@@ -87,6 +88,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_JSON_LD) }}
         />
+        <Analytics />
         <LanguageProvider>
           <AuthProvider>
             <SiteHeader />

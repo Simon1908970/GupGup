@@ -206,6 +206,13 @@ const ko = {
   "signup.passwordConfirmPlaceholder": "비밀번호 확인",
   "signup.checkSpam": "메일이 보이지 않으면 스팸(정크) 메일함도 확인해 주세요.",
   "signup.alreadyRegistered": "이미 가입된 이메일입니다. 로그인해 주세요. 비밀번호가 기억나지 않으면 비밀번호를 재설정할 수 있습니다.",
+  "inapp.title": "이 앱 안에서는 구글 로그인이 안 돼요",
+  "inapp.body": "Chrome이나 Safari에서 열면 구글로 로그인할 수 있어요. 이메일은 여기서도 쓸 수 있어요.",
+  "inapp.open": "브라우저에서 열기",
+  "inapp.copy": "링크 복사",
+  "inapp.copied": "복사했어요. Chrome이나 Safari 주소창에 붙여넣으세요.",
+  "inapp.menuHint": "안 열리면 앱 메뉴(⋯)에서 브라우저로 열거나 링크를 복사하세요.",
+  "auth.emailLinkOpened": "이메일 인증을 마쳤다면 이메일과 비밀번호로 로그인해 주세요.",
 
   "inquiries.contentPlaceholder": "문의 내용을 입력하세요",
 
@@ -572,6 +579,13 @@ const en: Dictionary = {
   "signup.passwordConfirmPlaceholder": "Confirm password",
   "signup.checkSpam": "Can't find the email? Please check your spam (junk) folder too.",
   "signup.alreadyRegistered": "This email is already registered. Please log in, or reset your password if you've forgotten it.",
+  "inapp.title": "Google login doesn't work inside this app",
+  "inapp.body": "Open this page in Chrome or Safari to log in with Google. Email works here too.",
+  "inapp.open": "Open in browser",
+  "inapp.copy": "Copy link",
+  "inapp.copied": "Copied. Paste it into the address bar in Chrome or Safari.",
+  "inapp.menuHint": "If it doesn't open, use the app menu (⋯) to open it in your browser, or copy the link.",
+  "auth.emailLinkOpened": "If you've confirmed your email, log in with your email and password.",
 
   "inquiries.contentPlaceholder": "Enter your inquiry",
 
@@ -846,6 +860,13 @@ const vi: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "Xác nhận mật khẩu",
   "signup.checkSpam": "Không thấy email? Vui lòng kiểm tra cả thư mục Spam (thư rác).",
   "signup.alreadyRegistered": "Email này đã được đăng ký. Vui lòng đăng nhập, hoặc đặt lại mật khẩu nếu bạn quên mật khẩu.",
+  "inapp.title": "Không đăng nhập Google được trong ứng dụng này",
+  "inapp.body": "Hãy mở bằng Chrome hoặc Safari để đăng nhập với Google. Bạn vẫn có thể dùng email tại đây.",
+  "inapp.open": "Mở bằng trình duyệt",
+  "inapp.copy": "Sao chép link",
+  "inapp.copied": "Đã sao chép. Hãy dán vào thanh địa chỉ của Chrome hoặc Safari.",
+  "inapp.menuHint": "Nếu không mở được, hãy vào menu (⋯) của ứng dụng để mở bằng trình duyệt hoặc sao chép link.",
+  "auth.emailLinkOpened": "Nếu đã xác minh email, vui lòng đăng nhập bằng email và mật khẩu.",
 
   "inquiries.contentPlaceholder": "Nhập nội dung yêu cầu hỗ trợ",
 
@@ -1199,6 +1220,13 @@ const th: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "ยืนยันรหัสผ่าน",
   "signup.checkSpam": "ไม่พบอีเมลใช่ไหม? กรุณาตรวจสอบในโฟลเดอร์สแปม (จดหมายขยะ) ด้วย",
   "signup.alreadyRegistered": "อีเมลนี้ลงทะเบียนแล้ว กรุณาเข้าสู่ระบบ หรือรีเซ็ตรหัสผ่านหากคุณลืมรหัสผ่าน",
+  "inapp.title": "เข้าสู่ระบบด้วย Google ในแอปนี้ไม่ได้",
+  "inapp.body": "เปิดหน้านี้ใน Chrome หรือ Safari เพื่อเข้าสู่ระบบด้วย Google ส่วนอีเมลใช้ที่นี่ได้เลย",
+  "inapp.open": "เปิดในเบราว์เซอร์",
+  "inapp.copy": "คัดลอกลิงก์",
+  "inapp.copied": "คัดลอกแล้ว วางในช่องที่อยู่ของ Chrome หรือ Safari ได้เลย",
+  "inapp.menuHint": "ถ้าเปิดไม่ได้ ให้กดเมนู (⋯) ของแอปเพื่อเปิดในเบราว์เซอร์ หรือคัดลอกลิงก์",
+  "auth.emailLinkOpened": "หากยืนยันอีเมลแล้ว กรุณาเข้าสู่ระบบด้วยอีเมลและรหัสผ่าน",
 
   "inquiries.contentPlaceholder": "กรอกรายละเอียดคำถาม",
 
@@ -1554,6 +1582,13 @@ const id: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "Konfirmasi kata sandi",
   "signup.checkSpam": "Tidak menemukan email? Silakan periksa juga folder Spam.",
   "signup.alreadyRegistered": "Email ini sudah terdaftar. Silakan masuk, atau atur ulang kata sandi jika Anda lupa.",
+  "inapp.title": "Login Google tidak bisa di dalam aplikasi ini",
+  "inapp.body": "Buka halaman ini di Chrome atau Safari untuk masuk dengan Google. Email tetap bisa dipakai di sini.",
+  "inapp.open": "Buka di browser",
+  "inapp.copy": "Salin link",
+  "inapp.copied": "Tersalin. Tempel di kolom alamat Chrome atau Safari.",
+  "inapp.menuHint": "Kalau tidak terbuka, buka lewat menu aplikasi (⋯) atau salin link-nya.",
+  "auth.emailLinkOpened": "Jika email sudah diverifikasi, silakan masuk dengan email dan kata sandi.",
 
   "inquiries.contentPlaceholder": "Masukkan isi pertanyaan",
 
@@ -1909,6 +1944,13 @@ const tl: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "Kumpirmahin ang password",
   "signup.checkSpam": "Hindi mo makita ang email? Pakisuri rin ang Spam folder mo.",
   "signup.alreadyRegistered": "Naka-register na ang email na ito. Mag-log in na lang, o i-reset ang password mo kung nakalimutan mo ito.",
+  "inapp.title": "Hindi gumagana ang Google login sa loob ng app na ito",
+  "inapp.body": "Buksan ito sa Chrome o Safari para mag-log in gamit ang Google. Puwede pa rin ang email dito.",
+  "inapp.open": "Buksan sa browser",
+  "inapp.copy": "Kopyahin ang link",
+  "inapp.copied": "Nakopya na. I-paste sa address bar ng Chrome o Safari.",
+  "inapp.menuHint": "Kung hindi bumukas, gamitin ang menu ng app (⋯) para buksan sa browser, o kopyahin ang link.",
+  "auth.emailLinkOpened": "Kung na-verify mo na ang email mo, mag-log in gamit ang email at password.",
 
   "inquiries.contentPlaceholder": "Ilagay ang detalye ng inquiry",
 
@@ -2266,6 +2308,13 @@ const lo: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "ຢືນຢັນລະຫັດຜ່ານ",
   "signup.checkSpam": "ບໍ່ເຫັນອີເມວບໍ? ກະລຸນາກວດສອບໃນໂຟນເດີ Spam (ອີເມວຂີ້ເຫຍື້ອ) ນຳ.",
   "signup.alreadyRegistered": "ອີເມວນີ້ໄດ້ລົງທະບຽນແລ້ວ. ກະລຸນາເຂົ້າສູ່ລະບົບ ຫຼື ຕັ້ງລະຫັດຜ່ານໃໝ່ ຖ້າທ່ານລືມລະຫັດຜ່ານ.",
+  "inapp.title": "ເຂົ້າສູ່ລະບົບດ້ວຍ Google ໃນແອັບນີ້ບໍ່ໄດ້",
+  "inapp.body": "ເປີດໜ້ານີ້ໃນ Chrome ຫຼື Safari ເພື່ອເຂົ້າສູ່ລະບົບດ້ວຍ Google. ອີເມວໃຊ້ຢູ່ນີ້ໄດ້ເລີຍ.",
+  "inapp.open": "ເປີດໃນບຣາວເຊີ",
+  "inapp.copy": "ສຳເນົາລິ້ງ",
+  "inapp.copied": "ສຳເນົາແລ້ວ. ວາງໃສ່ຊ່ອງທີ່ຢູ່ຂອງ Chrome ຫຼື Safari.",
+  "inapp.menuHint": "ຖ້າເປີດບໍ່ໄດ້, ໃຫ້ກົດເມນູ (⋯) ຂອງແອັບເພື່ອເປີດໃນບຣາວເຊີ ຫຼື ສຳເນົາລິ້ງ.",
+  "auth.emailLinkOpened": "ຖ້າຢືນຢັນອີເມວແລ້ວ, ກະລຸນາເຂົ້າສູ່ລະບົບດ້ວຍອີເມວ ແລະ ລະຫັດຜ່ານ.",
 
   "inquiries.contentPlaceholder": "ໃສ່ລາຍລະອຽດຄຳຖາມ",
 
@@ -2621,6 +2670,13 @@ const my: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "စကားဝှက်အတည်ပြုပါ",
   "signup.checkSpam": "အီးမေးလ် မတွေ့ဘူးလား။ Spam ဖိုင်တွဲကိုလည်း စစ်ဆေးပါ။",
   "signup.alreadyRegistered": "ဤအီးမေးလ်ဖြင့် စာရင်းသွင်းပြီးသားဖြစ်ပါသည်။ လော့ဂ်အင်ဝင်ပါ၊ သို့မဟုတ် စကားဝှက်မေ့နေပါက စကားဝှက်ကို ပြန်လည်သတ်မှတ်ပါ။",
+  "inapp.title": "ဒီအက်ပ်ထဲမှာ Google နဲ့ ဝင်လို့မရပါ",
+  "inapp.body": "Google နဲ့ဝင်ရန် ဒီစာမျက်နှာကို Chrome သို့မဟုတ် Safari မှာ ဖွင့်ပါ။ အီးမေးလ်ကို ဒီမှာလည်း သုံးနိုင်ပါတယ်။",
+  "inapp.open": "ဘရောက်ဇာမှာ ဖွင့်ရန်",
+  "inapp.copy": "လင့်ခ် ကူးယူရန်",
+  "inapp.copied": "ကူးယူပြီးပါပြီ။ Chrome သို့မဟုတ် Safari ရဲ့ လိပ်စာဘားမှာ ထည့်ပါ။",
+  "inapp.menuHint": "မပွင့်ပါက အက်ပ်မီနူး (⋯) မှ ဘရောက်ဇာဖြင့် ဖွင့်ပါ၊ သို့မဟုတ် လင့်ခ်ကို ကူးယူပါ။",
+  "auth.emailLinkOpened": "အီးမေးလ်အတည်ပြုပြီးပါက အီးမေးလ်နှင့် စကားဝှက်ဖြင့် ဝင်ပါ။",
 
   "inquiries.contentPlaceholder": "မေးမြန်းလိုသည့်အကြောင်းအရာထည့်ပါ",
 
@@ -2976,6 +3032,13 @@ const mn: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "Нууц үгээ баталгаажуулна уу",
   "signup.checkSpam": "Имэйл харагдахгүй байна уу? Спам (Spam) хавтсаа бас шалгана уу.",
   "signup.alreadyRegistered": "Энэ имэйл бүртгэлтэй байна. Нэвтэрнэ үү, эсвэл нууц үгээ мартсан бол шинээр тохируулна уу.",
+  "inapp.title": "Энэ апп дотор Google-ээр нэвтрэх боломжгүй",
+  "inapp.body": "Google-ээр нэвтрэхийн тулд Chrome эсвэл Safari дээр нээнэ үү. Имэйлээр эндээс ч нэвтэрч болно.",
+  "inapp.open": "Хөтчөөр нээх",
+  "inapp.copy": "Линк хуулах",
+  "inapp.copied": "Хууллаа. Chrome эсвэл Safari-ийн хаягийн мөрөнд буулгана уу.",
+  "inapp.menuHint": "Нээгдэхгүй бол аппын цэснээс (⋯) хөтчөөр нээх эсвэл линкийг хуулна уу.",
+  "auth.emailLinkOpened": "Имэйлээ баталгаажуулсан бол имэйл, нууц үгээрээ нэвтэрнэ үү.",
 
   "inquiries.contentPlaceholder": "Асуултын дэлгэрэнгүйг оруулна уу",
 
@@ -3331,6 +3394,13 @@ const ru: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "Подтвердите пароль",
   "signup.checkSpam": "Не видите письмо? Проверьте также папку «Спам».",
   "signup.alreadyRegistered": "Этот email уже зарегистрирован. Войдите в аккаунт или сбросьте пароль, если забыли его.",
+  "inapp.title": "Вход через Google не работает внутри этого приложения",
+  "inapp.body": "Откройте страницу в Chrome или Safari, чтобы войти через Google. Войти по email можно и здесь.",
+  "inapp.open": "Открыть в браузере",
+  "inapp.copy": "Скопировать ссылку",
+  "inapp.copied": "Скопировано. Вставьте в адресную строку Chrome или Safari.",
+  "inapp.menuHint": "Если не открывается, откройте в браузере через меню приложения (⋯) или скопируйте ссылку.",
+  "auth.emailLinkOpened": "Если вы подтвердили email, войдите с помощью email и пароля.",
 
   "inquiries.contentPlaceholder": "Введите текст обращения",
 
@@ -3775,6 +3845,13 @@ const km: Partial<Dictionary> = {
   "signup.passwordConfirmPlaceholder": "បញ្ជាក់ពាក្យសម្ងាត់",
   "signup.checkSpam": "រកមិនឃើញអ៊ីមែលទេ? សូមពិនិត្យមើលថត Spam ផងដែរ។",
   "signup.alreadyRegistered": "អ៊ីមែលនេះបានចុះឈ្មោះរួចហើយ។ សូមចូលគណនី ឬកំណត់ពាក្យសម្ងាត់ឡើងវិញ ប្រសិនបើអ្នកភ្លេចពាក្យសម្ងាត់។",
+  "inapp.title": "មិនអាចចូលដោយ Google ក្នុងកម្មវិធីនេះបានទេ",
+  "inapp.body": "សូមបើកទំព័រនេះក្នុង Chrome ឬ Safari ដើម្បីចូលដោយ Google។ អ៊ីមែលអាចប្រើនៅទីនេះបាន។",
+  "inapp.open": "បើកក្នុងកម្មវិធីរុករក",
+  "inapp.copy": "ចម្លងតំណ",
+  "inapp.copied": "បានចម្លងហើយ។ សូមបិទភ្ជាប់ក្នុងរបារអាសយដ្ឋានរបស់ Chrome ឬ Safari។",
+  "inapp.menuHint": "បើបើកមិនបាន សូមចូលម៉ឺនុយកម្មវិធី (⋯) ដើម្បីបើកក្នុងកម្មវិធីរុករក ឬចម្លងតំណ។",
+  "auth.emailLinkOpened": "ប្រសិនបើបានផ្ទៀងផ្ទាត់អ៊ីមែលហើយ សូមចូលដោយអ៊ីមែល និងពាក្យសម្ងាត់។",
 
   "inquiries.contentPlaceholder": "បញ្ចូលមាតិកាសំណួររបស់អ្នក",
 

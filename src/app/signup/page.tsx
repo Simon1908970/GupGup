@@ -5,11 +5,14 @@ import { useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { AuthTabs } from "@/components/auth/AuthTabs";
+import { InAppBrowserNotice } from "@/components/auth/InAppBrowserNotice";
 import { PasswordInput } from "@/components/auth/PasswordInput";
+import { useInAppBrowser } from "@/lib/hooks/useInAppBrowser";
 import { getErrorMessage } from "@/lib/utils";
 
 export default function SignupPage() {
   const { t } = useLanguage();
+  const inAppBrowser = useInAppBrowser();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState("");
@@ -76,6 +79,7 @@ export default function SignupPage() {
   return (
     <div className="mx-auto flex max-w-sm flex-col gap-4 px-4 py-10">
       <AuthTabs active="signup" />
+      {inAppBrowser && <InAppBrowserNotice app={inAppBrowser} />}
       <form onSubmit={handleSubmit} className="flex flex-col gap-3">
         <input
           type="email"

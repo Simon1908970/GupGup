@@ -69,6 +69,11 @@ export async function GET(request: Request) {
       .eq("id", userId)
       .maybeSingle();
     next = profile ? "/" : "/onboarding";
+  } else if (!safeNext) {
+    // No session: typically the confirmation link was opened in a different
+    // browser than the one that signed up. The email itself may well be
+    // confirmed, so ask for a normal login instead of a doomed onboarding form.
+    next = "/login?emailLink=1";
   }
 
   return NextResponse.redirect(`${origin}${next}`);

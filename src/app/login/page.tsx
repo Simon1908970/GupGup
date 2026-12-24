@@ -8,7 +8,9 @@ import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { AuthTabs } from "@/components/auth/AuthTabs";
 import { GoogleIcon } from "@/components/auth/GoogleIcon";
 import { FacebookIcon } from "@/components/auth/FacebookIcon";
+import { InAppBrowserNotice } from "@/components/auth/InAppBrowserNotice";
 import { PasswordInput } from "@/components/auth/PasswordInput";
+import { useInAppBrowser } from "@/lib/hooks/useInAppBrowser";
 import { getErrorMessage } from "@/lib/utils";
 
 // Facebook login is hidden until the Meta app can be published (Meta requires
@@ -27,6 +29,7 @@ function LoginPageInner() {
   const { t } = useLanguage();
   const router = useRouter();
   const searchParams = useSearchParams();
+  const inAppBrowser = useInAppBrowser();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
@@ -73,6 +76,15 @@ function LoginPageInner() {
         </p>
       )}
 
+      {searchParams.get("emailLink") && (
+        <p className="rounded-md bg-[var(--color-border-gray-light)] px-3 py-2 text-xs">
+          {t("auth.emailLinkOpened")}
+        </p>
+      )}
+
+      {inAppBrowser ? (
+        <InAppBrowserNotice app={inAppBrowser} />
+      ) : (
       <button
         onClick={() => handleOAuth("google")}
         className="relative flex h-11 items-center justify-center rounded-md border border-[var(--color-border-gray)] text-sm font-medium"
@@ -82,6 +94,7 @@ function LoginPageInner() {
         </span>
         <span>{t("auth.google")}</span>
       </button>
+      )}
       {SHOW_FACEBOOK_LOGIN && (
       <button
         onClick={() => handleOAuth("facebook")}

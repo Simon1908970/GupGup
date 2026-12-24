@@ -40,8 +40,8 @@ export default function PrivacyPage() {
 
       <p className="mt-8 text-xs text-[var(--color-text-muted)]">
         {lang === "ko"
-          ? "공고일자: 2026년 10월 1일 / 시행일자: 2026년 10월 1일"
-          : "Announced: October 1, 2026 / Effective: October 1, 2026"}
+          ? "공고일자: 2026년 12월 24일 / 시행일자: 2026년 12월 31일"
+          : "Announced: December 24, 2026 / Effective: December 31, 2026"}
       </p>
     </div>
   );
@@ -143,6 +143,13 @@ function PrivacyKo() {
           <li>위탁업무: 회원 정보 및 게시물 데이터베이스 저장·관리, 로그인 인증 처리, 이미지 파일(프로필 사진 등) 저장</li>
           <li>위탁기간: 서비스 제공기간 동안 (해외 클라우드 서버 이용)</li>
         </ul>
+        <ul className="list-disc space-y-1 pl-5 pt-3">
+          <li>수탁업체: Google LLC (미국)</li>
+          <li>위탁업무: Google Analytics를 이용한 방문 통계 분석 (유입 경로, 방문한 페이지, 스크롤·클릭·사이트 내 검색 등 이용 행동, 가입 완료 여부)</li>
+          <li>이전 항목 및 방법: 쿠키 식별자, 방문 페이지 주소(검색어 포함), 이용 행동, 유입 경로, 기기·브라우저 정보, 대략적인 지역을 서비스 이용 시 네트워크로 전송</li>
+          <li>보유기간: 마지막 이용일로부터 최대 14개월</li>
+          <li>닉네임, 이메일, 게시글·쪽지 내용은 전송하지 않으며, 광고 개인 맞춤에 사용하지 않습니다.</li>
+        </ul>
       </Section>
 
       <Section title="6. 이용자 및 법정대리인의 권리와 행사방법">
@@ -171,6 +178,7 @@ function PrivacyKo() {
         <ul className="list-disc space-y-1 pl-5">
           <li>운영자는 이용자에게 맞춤화된 서비스를 제공하기 위해 쿠키를 사용할 수 있습니다.</li>
           <li>이용자는 웹 브라우저 설정을 통해 쿠키 저장을 거부할 수 있으며, 이 경우 로그인 유지 등 서비스 이용에 일부 제한이 있을 수 있습니다.</li>
+          <li>방문 통계를 위해 Google Analytics 쿠키를 사용합니다. Google Analytics 차단 브라우저 부가기능(https://tools.google.com/dlpage/gaoptout)으로 수집을 거부할 수 있습니다.</li>
         </ul>
       </Section>
 
@@ -277,6 +285,13 @@ function PrivacyEn() {
           <li>Outsourced tasks: storage and management of the member information and post database, login authentication processing, and storage of image files (such as profile photos)</li>
           <li>Outsourcing period: for the duration of the Service (using an overseas cloud server)</li>
         </ul>
+        <ul className="list-disc space-y-1 pl-5 pt-3">
+          <li>Processor: Google LLC (United States)</li>
+          <li>Outsourced tasks: visit statistics using Google Analytics (traffic source, pages visited, usage such as scrolling, clicks and on-site searches, and whether sign-up was completed)</li>
+          <li>Items and method of transfer: cookie identifier, page address (including search terms), usage activity, traffic source, device and browser information, and approximate location, sent over the network when the Service is used</li>
+          <li>Retention period: up to 14 months from the last visit</li>
+          <li>Nicknames, email addresses, and the contents of posts and messages are not sent, and the data is not used for ad personalization.</li>
+        </ul>
       </Section>
 
       <Section title="6. Rights of Users and Legal Representatives and How to Exercise Them">
@@ -305,6 +320,7 @@ function PrivacyEn() {
         <ul className="list-disc space-y-1 pl-5">
           <li>The Operator may use cookies to provide a customized service to users.</li>
           <li>Users may refuse to allow cookies through their web browser settings, in which case some features of the Service, such as staying logged in, may be limited.</li>
+          <li>Google Analytics cookies are used for visit statistics. Users may opt out with the Google Analytics opt-out browser add-on (https://tools.google.com/dlpage/gaoptout).</li>
         </ul>
       </Section>
 

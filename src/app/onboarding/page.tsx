@@ -14,6 +14,7 @@ import { Avatar } from "@/components/common/Avatar";
 import { DefaultAvatarPicker } from "@/components/common/DefaultAvatarPicker";
 import { randomDefaultAvatar } from "@/lib/constants/avatars";
 import { SIGNUP_BONUS } from "@/lib/constants/points";
+import { trackEvent } from "@/lib/analytics";
 import { getErrorMessage } from "@/lib/utils";
 
 export default function OnboardingPage() {
@@ -122,6 +123,7 @@ export default function OnboardingPage() {
         }
         throw insertError;
       }
+      trackEvent("sign_up");
       if (avatarFile) {
         const formData = new FormData();
         formData.append("file", avatarFile);
