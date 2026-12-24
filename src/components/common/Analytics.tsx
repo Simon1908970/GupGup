@@ -8,11 +8,15 @@ import { GA_ID } from "@/lib/analytics";
 // starts on the next page instead, so those addresses are never sent.
 const SKIP = /^\/(auth|reset-password|admin)(\/|$)/;
 
+// The privacy policy that discloses analytics takes effect on this date (Korea
+// time). Checked in the browser because pages are prerendered at build time.
+const START = Date.parse("2026-12-31T00:00:00+09:00");
+
 // Page changes inside the site are counted by GA's own "page changes based on
 // browser history events" setting (on by default). ignore_referrer keeps the
 // original source (TikTok, Facebook...) when someone returns from Google login.
 const INIT = `
-if (!/[?&](code|token_hash)=/.test(location.search)) {
+if (Date.now() >= ${START} && !/[?&](code|token_hash)=/.test(location.search)) {
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { dataLayer.push(arguments); };
   gtag("js", new Date());
